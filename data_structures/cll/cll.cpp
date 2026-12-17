@@ -1,6 +1,9 @@
-/*
-    A simple class for Cicular Linear Linked List
-*/
+/**
+ * @file
+ * @brief Implementation of a circular linked list.
+ * @details Defines the member functions of the circular linked list,
+ * including insertion, display, and search operations.
+ */
 #include "cll.h"
 using namespace std;
 
